@@ -13,9 +13,10 @@ Welcome to the 40423138.github.io wiki!
 
 
 電腦輔助設計實習 (一)
-2016FallCADP 課程倉儲: https://github.com/mdecourse/2016fallcadp
 
-2016FallCADP 上課筆記: https://github.com/mdecourse/2016fallcadp/wiki
+* 2016FallCADP 課程倉儲: https://github.com/mdecourse/2016fallcadp
+
+* 2016FallCADP 上課筆記: https://github.com/mdecourse/2016fallcadp/wiki
 
 2016Fall 電腦輔助設計實習的課程, 其分組評分規劃的內容與計算機程式 相同, 每一個修課學員都必須擁有一個 github 帳號, 而且在其帳號下建立個人的課程作業倉儲 2016fallcadp_hw, 並且自選組員 6 人一組, 最後不足 4 人之組員則可依學號序, 從第1組每組一員依序納入分組.
 
