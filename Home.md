@@ -3,12 +3,14 @@ Welcome to the 40423138.github.io wiki!
 
 從機械設計工程師職務說明中, 列出一位機械設計工程師的工作內容為:
 
-1.參與機械設計討論及制定之會議
-2.進行機械設計並輸出設計文件( 機器圖紙、外購件清單、機器操作說明書等)
-3.協助機器製造、安裝等後續工作，並與相關部門做溝通
-4.針對測試有誤之設計不良原因做調整改善
-5.改良舊機台或設計新機台以適應新產品之生產需求
-6.學習市場新技術並適時將新技術引進企業
+1. 參與機械設計討論及制定之會議
+2. 進行機械設計並輸出設計文件( 機器圖紙、外購件清單、機器操作說明書等)
+3. 協助機器製造、安裝等後續工作，並與相關部門做溝通
+4. 針對測試有誤之設計不良原因做調整改善
+5. 改良舊機台或設計新機台以適應新產品之生產需求
+6. 學習市場新技術並適時將新技術引進企業
+
+
 
 電腦輔助設計實習 (一)
 2016FallCADP 課程倉儲: https://github.com/mdecourse/2016fallcadp
@@ -25,8 +27,8 @@ Welcome to the 40423138.github.io wiki!
 
 以下則為各修課組員在 github 登入後, 必須完成的動作:
 
-1.fork https://github.com/mdecourse/2016fallcadp 倉儲, 所有學員都必須透過 pull request 修改倉儲內容, 各組組長將設為此倉儲的 collaborators, 負責審核處理各組員所提出的拉回請求.
-2.在自己的 github 帳號下, 建立 2016cadp_hw 個人作業倉儲, 並將個人上課筆記, 寫在此倉儲的對應 wiki 中, 且將 default branch 設為 gh-pages.
-3.各組自選組員後, 將透過 https://github.com/mdecourse/2016fallcp/blob/master/2016springgrouping.py 程式, 直接在瀏覽器中進行定組序與排座位流程, 各組組長須透過 pull requests, 將各組名單送到 2016fallcadp 倉儲後進行.
-4.組序確定後, 各組組長在自己的 github 帳號下, 建立分組的評量倉儲, 2016fallcadp_ag1 (以甲班第1組為例, 其餘各班各組則依班別與組序修改), 且將各組組員的作業倉儲設為 submodule, 子目錄名稱為各組員的 github 帳號. 有關 submodule 的用法與維護, 請參考 https://github.com/mdecourse/2016fallcpa/wiki 中的說明. 設定範例, 請參考 https://github.com/scrum-1/2016fallcp_ag100.
-5.上述動作完成後, 請依照課程規劃與上課筆記中的說明, 進行課程的研習.
+1. fork https://github.com/mdecourse/2016fallcadp 倉儲, 所有學員都必須透過 pull request 修改倉儲內容, 各組組長將設為此倉儲的 collaborators, 負責審核處理各組員所提出的拉回請求.
+2. 在自己的 github 帳號下, 建立 2016cadp_hw 個人作業倉儲, 並將個人上課筆記, 寫在此倉儲的對應 wiki 中, 且將 default branch 設為 gh-pages.
+3. 各組自選組員後, 將透過 https://github.com/mdecourse/2016fallcp/blob/master/2016springgrouping.py 程式, 直接在瀏覽器中進行定組序與排座位流程, 各組組長須透過 pull requests, 將各組名單送到 2016fallcadp 倉儲後進行.
+4. 組序確定後, 各組組長在自己的 github 帳號下, 建立分組的評量倉儲, 2016fallcadp_ag1 (以甲班第1組為例, 其餘各班各組則依班別與組序修改), 且將各組組員的作業倉儲設為 submodule, 子目錄名稱為各組員的 github 帳號. 有關 submodule 的用法與維護, 請參考 https://github.com/mdecourse/2016fallcpa/wiki 中的說明. 設定範例, 請參考 https://github.com/scrum-1/2016fallcp_ag100.
+5. 上述動作完成後, 請依照課程規劃與上課筆記中的說明, 進行課程的研習.
